@@ -1,5 +1,5 @@
 PODS:
-  - app_settings (6.1.2):
+  - app_settings (7.0.0):
     - Flutter
   - audioplayers_darwin (0.0.1):
     - Flutter
@@ -286,7 +286,7 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/webview_flutter_wkwebview/darwin"
 
 SPEC CHECKSUMS:
-  app_settings: 0341ec6daa4f0c50f5a421bf0ad7c36084db6e90
+  app_settings: 50c2f120b92ae7eef2e03b1fe9c19e4b520a15ad
   audioplayers_darwin: 4f9ca89d92d3d21cec7ec580e78ca888e5fb68bd
   camera_avfoundation: be3be85408cd4126f250386828e9b1dfa40ab436
   connectivity_plus: cb623214f4e1f6ef8fe7403d580fdad517d2f7dd
