@@ -1,0 +1,441 @@
+{
+    "file_id": "",
+    "build_type": "cloud-iwcm",
+    "build_version": "v25.3.0",
+    "config": {
+        "PACKAGE_NAME": "",
+        "BUILD": {
+            "FLAGS": [
+                {
+                    "key": "STRING_ENCRYPTION",
+                    "display_name": "String Encryption",
+                    "description": "String Encryption (Enterprise Distribution 의 경우 지원하지 않습니다.)",
+                    "description_en": "String Encryption (Not supported for Enterprise Distribution.)",
+                    "description_ja": "String Encryption (Enterprise Distributionの場合はサポートしていません。)",
+                    "value": true,
+                    "required": false,
+                    "options": [
+                        {
+                            "key": "STRING_ENCRYPTION_EXCLUDE_RULE",
+                            "description": "Swift & Objective-C 문자열 암호화 시, 예외 처리할 문자열을 지정합니다 (#문자열)(**전체 예외 처리할 단어);;예시 : #StringA#StringB#StringC**ABC",
+                            "description_en": "Specify the String to be excluded from encryption when performing Swift & Objective-C string encryption. (#string)(**words to handle the entire exception);;Example : #StringA#StringB#StringC**ABC",
+                            "description_ja": "Swift&Objective-C文字列暗号化時に例外を処理する文字列を指定します（＃文字列）(**全体例外処理する単語);;例 : #StringA#StringB#StringC**ABC",
+                            "display_name": "String Encryption Exclude Rule",
+                            "value": "",
+                            "required": false,
+                            "component_type": "textarea",
+                            "dependence_key": "STRING_ENCRYPTION"
+                        },
+                        {
+                            "key": "OBJC_STRING_ENCRYPTION_SELF",
+                            "display_name": "Objective-C String Encryption",
+                            "description": "Objective-C 문자열 암호화 여부를 지정합니다.;(__cfstring 에 대해서만 문자열 암호화를 지원합니다.)",
+                            "description_en": "Specifies whether the Objective-C String Encryption is enabled.;(Supports String Encryption only for __cfstring.)",
+                            "description_ja": "Objective-C文字列暗号化するかどうかを指定します。;(__cfstringに対してのみ文字列暗号化をサポートします。)",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        },
+                        {
+                            "key": "SWIFT_STRING_ENCRYPTION_SELF",
+                            "display_name": "Swift String Encryption",
+                            "description": "Swift 문자열 암호화 여부를 지정합니다.;(__cstring & __ustring 섹션에 노출되어있는 문자열에 대해서만 암호화를 지원합니다.)",
+                            "description_en": "Specifies whether Swift String Encryption is enabled.;(Encryption is supported only for strings exposed in the __cstring & __ustring section.)",
+                            "description_ja": "Swift文字列暗号化するかどうかを指定します。;(__cstring & __ustring セクションに露出している文字列に対してのみ暗号化をサポートします。)",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        }
+                    ]
+                },
+                {
+                    "key": "PROTECTION",
+                    "display_name": "Protection",
+                    "description": "Protection",
+                    "value": true,
+                    "required": false,
+                    "options": [
+                        {
+                            "key": "ADVANCED_PROTECTION",
+                            "display_name": "Advanced Protection",
+                            "description": "즉시 차단이 필요한 공격에 대한 탐지를 선제적으로 수행하며, 탐지 즉시 앱을 종료하여 보안성을 향상합니다.",
+                            "description_en": "Proactively detect attacks that require immediate blocking, and improve security by shutting down the app immediately after detection.",
+                            "description_ja": "直ちに遮断が必要な攻撃に対する探知を先制的に遂行し、探知直後にアプリを終了して保安性を向上させます。",
+                            "value": true,
+                            "required": false,
+                            "component_type": "switch"
+                        },
+                        {
+                            "key": "JAILBREAK_DETECT",
+                            "display_name": "Jailbreak Detect",
+                            "description": "탈옥을 탐지합니다.",
+                            "description_en": "Detect jailbreak.",
+                            "description_ja": "脱獄を探知します。",
+                            "value": true,
+                            "required": false,
+                            "component_type": "switch"
+                        },
+                        {
+                            "key": "JAILBREAK_DETECT_MESSAGE",
+                            "display_name": "Jailbreak Detect Message",
+                            "description": "탈옥 탐지 시 보여줄 메시지를 지정합니다.",
+                            "description_en": "Specify the message to show when jailbreak is detected.",
+                            "description_ja": "脱獄の探知時に表示するメッセージを指定します。",
+                            "value": "탈옥이나 루팅을 통한 비정상 단말의 경우 지원하지 않습니다.",
+                            "value_en": "Support is not provided for abnormal devices that have undergone jailbreaking or rooting.",
+                            "value_ja": "脱獄やルーティングによる異常端末の場合はサポートされていません。",
+                            "required": false,
+                            "component_type": "switch",
+                            "dependence_key": "JAILBREAK_DETECT"
+                        },
+                        {
+                            "key": "THREAT_DETECT",
+                            "display_name": "Threat Detect",
+                            "description": "앱 위협을 탐지합니다.",
+                            "description_en": "Detect app threats.",
+                            "description_ja": "アプリの脅威を検出します。",
+                            "value": true,
+                            "required": false,
+                            "component_type": "switch"
+                        },
+                        {
+                            "key": "THREAT_DETECT_MESSAGE",
+                            "display_name": "Threat Detect Message",
+                            "description": "앱 위협 탐지 시 보여줄 메시지를 지정합니다.",
+                            "description_en": "Specify the message to show when detecting an app threat.",
+                            "description_ja": "アプリの脅威検出時に表示するメッセージを指定します。",
+                            "value": "앱 공격 시도가 감지되었습니다.",
+                            "value_en": "App attack attempt detected.",
+                            "value_ja": "アプリ攻撃の試みが検出されました。",
+                            "required": false,
+                            "component_type": "switch",
+                            "dependence_key": "THREAT_DETECT"
+                        },
+                        {
+                            "key": "INTEGRITY_DETECT",
+                            "display_name": "Integrity Detect",
+                            "description": "앱 위변조를 탐지합니다.",
+                            "description_en": "Detect forgery/modification of the app.",
+                            "description_ja": "アプリの偽造/修正を検出します。",
+                            "value": true,
+                            "required": false,
+                            "component_type": "switch"
+                        },
+                        {
+                            "key": "INTEGRITY_DETECT_MESSAGE",
+                            "display_name": "Integrity Detect Message",
+                            "description": "앱 위변조 탐지 시 보여줄 메시지를 지정합니다.",
+                            "description_en": "Specify the message to show when detecting forgery/modification of the app.",
+                            "description_ja": "アプリの偽造/修正を検出するときに表示するメッセージを指定します。",
+                            "value": "앱이 변조되어 구동할 수 없습니다.",
+                            "value_en": "The app is tampered with and cannot run.",
+                            "value_ja": "アプリが変調されて起動できません。",
+                            "required": false,
+                            "component_type": "switch",
+                            "dependence_key": "INTEGRITY_DETECT"
+                        },
+                        {
+                            "key": "DETECT_ALERT",
+                            "display_name": "Detect Alert",
+                            "description": "앱 보안 위협 탐지 시 알림 창을 띄울지 정합니다.",
+                            "description_en": "Determines whether to display a alert when app security threats are detected.",
+                            "description_ja": "アプリのセキュリティ脅威検出時に通知ウィンドウを表示するかどうかを決定します。 通知ウィンドウを開いて8秒後にアプリが自動的に終了します",
+                            "value": true,
+                            "required": false,
+                            "component_type": "switch"
+                        },
+                        {
+                            "key": "TERMINATE_ON_DETECT",
+                            "display_name": "Terminate On Detect",
+                            "description": "로컬 자동 탐지 시 앱 강제 종료.",
+                            "description_en": "Shut down the app when local-auto detection is triggered.",
+                            "description_ja": "ローカル自動検出がトリガーされると、アプリをシャットダウンします。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "switch",
+                            "dependence_key": "DETECT_ALERT"
+                        },
+                        {
+                            "key": "TERMINATE_ON_DETECT_TIMER",
+                            "display_name": "Terminate On Detect Timer",
+                            "description": "로컬 자동 탐지 후 강제 종료할 시간을 설정. (초 단위로 입력, Protection - Terminate On Detect 옵션 활성화 시 사용 가능)",
+                            "description_en": "Set the time to terminate after local-auto detection is triggered. (in seconds, available when the 'Protection - Terminate On Detect' option is enabled)",
+                            "description_ja": "ローカル自動検出後、強制終了する時間を設定します。 (秒単位で入力、Protection - Terminate On Detect オプションの活性化時に使用可能)",
+                            "value": "8",
+                            "required": true,
+                            "component_type": "switch",
+                            "dependence_key": "TERMINATE_ON_DETECT"
+                        },
+                        {
+                            "key": "ANTI_DEBUGGING",
+                            "display_name": "Anti-Debugging",
+                            "description": "디버그 모드에서 실행되는 것을 방지합니다.",
+                            "description_en": "Prevents debugging from attaching.",
+                            "description_ja": "デバッグのアタッチを防止します。",
+                            "value": true,
+                            "required": false,
+                            "component_type": "checkbox"
+                        }
+                    ]
+                },
+                {
+                    "key": "MANUAL_PROTECTION",
+                    "display_name": "Manual Protection",
+                    "description": "Manual Protection",
+                    "value": true,
+                    "required": false,
+                    "options": [
+                        {
+                            "key": "DETECT_MANUALLY",
+                            "display_name": "Detect Manually / Server Auth Manually",
+                            "description": "로컬 인증 또는 서버 인증을 수동으로 구현하여 사용할 수 있습니다.",
+                            "description_en": "You can manually implement and use either local authentication or server authentication.",
+                            "description_ja": "ローカル認証またはサーバー認証を手動で実装して使用できます。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "switch"
+                        },
+                        {
+                            "key": "RADAR_SERVER_AUTH_MANUALLY",
+                            "display_name": "Radar Server Auth",
+                            "description": "AppSuit Radar 가 적용된 서버 인증을 사용합니다.",
+                            "description_en": "Enable Server Auth with AppSuit Radar.",
+                            "description_ja": "AppSuit Radarによるサーバー認証を有効にします。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "switch",
+                            "dependence_key": "DETECT_MANUALLY"
+                        },
+                        {
+                            "key": "DETECT_MANUALLY_TERMINATE_ON_DETECT",
+                            "display_name": "Terminate On Detect",
+                            "description": "수동 인증 탐지 시 앱 강제 종료.",
+                            "description_en": "Shut down the app when manual authentication detection is triggered.",
+                            "description_ja": "手動認証の検出時にアプリを強制終了します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "switch",
+                            "dependence_key": "DETECT_MANUALLY"
+                        },
+                        {
+                            "key": "DETECT_MANUALLY_TERMINATE_ON_DETECT_TIMER",
+                            "display_name": "Terminate On Detect Timer",
+                            "description": "수동 인증 탐지 후 강제 종료할 시간을 설정. (초 단위로 입력, Manual Protection - Terminate On Detect 옵션 활성화 시 사용 가능)",
+                            "description_en": "Set the time to terminate after manual authentication detection is triggered. (in seconds, available when the 'Manual Protection - Terminate On Detect' option is enabled)",
+                            "description_ja": "手動認証の検出後、強制終了する時間を設定します。 (秒単位で入力、Manual Protection - Terminate On Detect オプションの活性化時に使用可能)",
+                            "value": "8",
+                            "required": true,
+                            "component_type": "switch",
+                            "dependence_key": "DETECT_MANUALLY_TERMINATE_ON_DETECT"
+                        }
+                    ]
+                },
+                {
+                    "key": "ENCRYPTION",
+                    "display_name": "Encryption",
+                    "description": "Encryption",
+                    "description_en": "Encryption",
+                    "description_ja": "Encryption",
+                    "value": true,
+                    "required": false,
+                    "options": [
+                        {
+                            "key": "RESOURCE_ENCRYPTION_TARGET_FILE",
+                            "display_name": "Resource Encryption",
+                            "description": "Resource 암호화를 적용할 파일을 지정합니다. (#파일명);;예시 : #location.json #sample.txt #Stealien.png",
+                            "description_en": "Specify the files to be apply Resource Encryption. (#file name);;ex : #location.json #sample.txt #Stealien.png",
+                            "description_ja": "リソース暗号化を適用するファイルを指定します。 (#ファイル名);;ex : #location.json #sample.txt #Stealien.png",
+                            "value": "",
+                            "required": false,
+                            "component_type": "textarea"
+                        },
+                        {
+                            "key": "RESOURCE_ENCRYPTION",
+                            "display_name": "Encrypt Specified Files (Native App Only)",
+                            "description": "ipa 의 Bundle 에 노출되는 파일을 암호화 합니다.",
+                            "description_en": "Encrypts the files that is exposed to a bundle of ipa.",
+                            "description_ja": "ipa のBundle に露出するファイルを暗号化します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        },
+                        {
+                            "key": "ENCRYPT_MAIN_JSBUNDLE",
+                            "display_name": "Encrypt main.jsbundle (React-Native App Only)",
+                            "description": "ReactNative 기반 ipa 의 Bundle 에 노출되는 main.jsbundle 파일을 암호화합니다.",
+                            "description_en": "Encrypts the main.js file that is exposed to a bundle of ReactNative-based ipa.",
+                            "description_ja": "ReactNativeベースipaのBundleに露出するmain.jsファイルを暗号化します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        }
+                    ]
+                },
+                {
+                    "key": "OBFUSCATION",
+                    "display_name": "Obfuscation",
+                    "description": "Obfuscation",
+                    "value": true,
+                    "required": false,
+                    "options": [
+                        {
+                            "key": "DYNAMIC_API_HIDING",
+                            "display_name": "Dynamic API Hiding",
+                            "description": "Decompiler 를 통한 정적 분석 시 함수를 식별하지 못하도록 숨깁니다.",
+                            "description_en": "It hides functions during static analysis through a decompiler from being identified.",
+                            "description_ja": "デコンパイラを通じた静的分析時に関数を識別できないように隠します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        },
+                        {
+                            "key": "SYMBOL_DELETE",
+                            "display_name": "Symbol Delete",
+                            "description": "심볼 및 디버깅 정보를 제거합니다.",
+                            "description_en": "Removes symbol and debugging information.",
+                            "description_ja": "シンボルとデバッグ情報を削除します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        },
+                        {
+                            "key": "LOG_HIDING",
+                            "display_name": "Log Hiding",
+                            "description": "Xcode Device Console 에서 NSLog 출력을 하지 않도록 설정합니다.",
+                            "description_en": "Disable NSLog output from the Xcode Device Console.",
+                            "description_ja": "Xcode Device Console からNSLog出力をしないように設定します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        },
+                        {
+                            "key": "CLASS_NAME_OBFUSCATION_RULE",
+                            "description": "클래스명 난독화 시, 예외 처리할 클래스명을 지정합니다 (#클래스명)(**전체 예외 처리할 단어);;예시 : #ClassA#ClassB#ClassC**ABC",
+                            "description_en": "Specify the class names to be excluded from obfuscation when performing class name obfuscation. (#class name)(**words to handle the entire exception);;Example : #ClassA#ClassB#ClassC**ABC",
+                            "description_ja": "クラス名の難読化時、例外処理するクラス名を指定します(#クラス名)(**全体例外処理する単語);;例 : #ClassA#ClassB#ClassC**ABC",
+                            "display_name": "Class Name Obfuscation Exclude Rule",
+                            "value": "",
+                            "required": false,
+                            "component_type": "textarea",
+                            "dependence_key": "CLASS_NAME_OBFUSCATION"
+                        },
+                        {
+                            "key": "OBJC_CLASS_NAME_OBFUSCATION",
+                            "description": "Objective-C 클래스명을 난독화합니다.",
+                            "description_en": "Obfuscate the Objective-C class name(s).",
+                            "description_ja": "Objective-Cクラス名を難読化します。",
+                            "display_name": "Objective-C Class Name Obfuscation",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox",
+                            "dependence_key": "CLASS_NAME_OBFUSCATION"
+                        },
+                        {
+                            "key": "SWIFT_CLASS_NAME_OBFUSCATION",
+                            "description": "Swift 클래스명을 난독화합니다.",
+                            "description_en": "Obfuscate the Swift class name(s).",
+                            "description_ja": "Swiftクラス名を難読化します。",
+                            "display_name": "Swift Class Name Obfuscation",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox",
+                            "dependence_key": "CLASS_NAME_OBFUSCATION"
+                        }
+                    ]
+                },
+                {
+                    "key": "FRAMEWORK_PROTECTION",
+                    "display_name": "Framework Protection",
+                    "description": "Framework 보호 기능 (기능 적용이 가능한 Framework 에만 기능이 적용됩니다.)",
+                    "description_en": "Enables protection for the framework (applies only to supported frameworks).",
+                    "description_ja": "Framework の保護機能を有効にします（機能が適用可能な Framework のみ対象となります）。",
+                    "value": true,
+                    "required": false,
+                    "options": [
+                        {
+                            "key": "FRAMEWORK_PROTECTION_INCLUDE_RULE",
+                            "description": "Framework 보호 기능을 적용할 Framework 이름을 지정합니다. (#Framework 이름);;예시 : #FrameworkA#FrameworkB#FrameworkC",
+                            "description_en": "When enabling protection features for frameworks, specify the names of the frameworks to apply the features to. (#Framework name);;Example: #FrameworkA#FrameworkB#FrameworkC",
+                            "description_ja": "Framework の保護機能を有効にする場合、機能を適用する Framework 名を指定します。（#Framework 名）;;例：#FrameworkA#FrameworkB#FrameworkC",
+                            "display_name": "Framework Protection",
+                            "value": "",
+                            "required": false,
+                            "component_type": "textarea",
+                            "dependence_key": "FRAMEWORK_PROTECTION"
+                        },
+                        {
+                            "key": "FRAMEWORK_SYMBOL_DELETE",
+                            "display_name": "Framework Symbol Delete",
+                            "description": "Framework 의 심볼 및 디버깅 정보를 제거합니다.",
+                            "description_en": "Removes the framework's symbols and debugging information.",
+                            "description_ja": "フレームワークのシンボルおよびデバッグ情報を削除します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        },
+                        {
+                            "key": "FRAMEWORK_LOG_HIDING",
+                            "display_name": "Framework Log Hiding",
+                            "description": "Xcode Device Console 에서 Framework 의 NSLog 출력을 하지 않도록 설정합니다.",
+                            "description_en": "Prevents the framework's NSLog output from appearing in the Xcode Device Console.",
+                            "description_ja": "Xcode Device Console でフレームワークのNSLog出力が表示されないように設定します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        }
+                    ]
+                },
+                {
+                    "key": "UTILITY",
+                    "display_name": "Utility",
+                    "description": "Utility",
+                    "value": true,
+                    "required": false,
+                    "options": [
+                        {
+                            "key": "SERVER_AUTH_USE_BUILD_VERSION",
+                            "display_name": "Use CFBundleVersion for Server Auth",
+                            "description": "서버 인증 시 BundleShortVersionString 대신 BundleBuildVersion 을 사용합니다.",
+                            "description_en": "Use CFBundleVersion instead of CFBundleShortVersionString for Server Auth.",
+                            "description_ja": "サーバー認証時、Bundle Short Version Stringの代わりにBundle Build Versionを使用します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "checkbox"
+                        },
+                        {
+                            "key": "RADAR",
+                            "display_name": "Use Radar Server",
+                            "description": "AppSuit Radar 서버를 사용합니다.",
+                            "description_en": "Use AppSuit Radar Server.",
+                            "description_ja": "AppSuit Radar サーバーを使用します。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "switch"
+                        },
+                        {
+                            "key": "RADAR_URL",
+                            "display_name": "Set Radar Server URL",
+                            "description": "통신할 AppSuit Radar 서버의 URL 을 설정합니다.",
+                            "description_en": "Set AppSuit Radar Server URL.",
+                            "description_ja": "AppSuit Radar サーバーとの通信のためのURLを設定します。",
+                            "value": "https://radar.appsu.it/radar/",
+                            "required": false,
+                            "component_type": "switch",
+                            "dependence_key": "RADAR"
+                        },
+                        {
+                            "key": "SSL_PINNING",
+                            "display_name": "Use SSL Pinning",
+                            "description": "SSL Pinning 기능을 활성화합니다.",
+                            "description_en": "Enable SSL Pinning feature.",
+                            "description_ja": "SSL Pinning 機能を有効にします。",
+                            "value": false,
+                            "required": false,
+                            "component_type": "switch"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

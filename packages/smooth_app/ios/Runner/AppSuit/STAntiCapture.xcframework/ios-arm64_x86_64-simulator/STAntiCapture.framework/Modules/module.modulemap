@@ -1,0 +1,4 @@
+framework module STAntiCapture {
+  header "STAntiCapture-Swift.h"
+  requires objc
+}

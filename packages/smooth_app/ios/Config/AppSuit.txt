@@ -1,0 +1,51 @@
+[AppSuitWeb]
+appsuit_web_url = https://cloud.appsu.it
+login_username = idguest
+login_password = 1nd0_Gu3$t
+
+appsuit_options = {
+    "MODULE_VERSION": "v25.3.0",
+    "LANGUAGE": "en",
+
+    "STRING_ENCRYPTION_EXCLUDE_RULE": "",
+    "OBJC_STRING_ENCRYPTION_SELF": true,
+    "SWIFT_STRING_ENCRYPTION_SELF": true,
+
+    "ADVANCED_PROTECTION": true,
+    "JAILBREAK_DETECT": true,
+    "JAILBREAK_DETECT_MESSAGE": "Support is not provided for abnormal devices that have undergone jailbreaking or rooting.",
+    "THREAT_DETECT": true,
+    "THREAT_DETECT_MESSAGE": "App attack attempt detected.",
+    "INTEGRITY_DETECT": true,
+    "INTEGRITY_DETECT_MESSAGE": "The app is tampered with and cannot run.",
+    "DETECT_ALERT": true,
+    "TERMINATE_ON_DETECT": true,
+    "TERMINATE_ON_DETECT_TIMER": "8",
+    "ANTI_DEBUGGING": true, 
+
+    "DETECT_MANUALLY": false,
+    "RADAR_SERVER_AUTH_MANUALLY": false,
+    "DETECT_MANUALLY_TERMINATE_ON_DETECT": false,
+    "DETECT_MANUALLY_TERMINATE_ON_DETECT_TIMER": "8",
+
+    "RESOURCE_ENCRYPTION_TARGET_FILE": "",
+    "RESOURCE_ENCRYPTION": false,
+    "ENCRYPT_MAIN_JSBUNDLE": false,
+
+    "DYNAMIC_API_HIDING": true,
+    "SYMBOL_DELETE": true,
+    "LOG_HIDING": true,
+
+    "CLASS_NAME_OBFUSCATION_RULE": "",
+    "OBJC_CLASS_NAME_OBFUSCATION": true,
+    "SWIFT_CLASS_NAME_OBFUSCATION": true,
+
+    "FRAMEWORK_PROTECTION_INCLUDE_RULE": "",
+    "FRAMEWORK_SYMBOL_DELETE": true,
+    "FRAMEWORK_LOG_HIDING": true,
+
+    "SERVER_AUTH_USE_BUILD_VERSION": false,
+    "RADAR": false,
+    "RADAR_URL": "https://radar-dev.appsu.it/radar/",
+    "SSL_PINNING": false
+ }

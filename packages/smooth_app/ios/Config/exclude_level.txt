@@ -1,0 +1,7 @@
+[AppSuit-iOS-Doctor]
+
+exclude_swift_nsclassfromstring_class = True
+exclude_swift_string_describing_class = True
+exclude_swift_uinib_class = True
+exclude_swift_uistoryboard_class = True
+exclude_swift_unarchiver_class = True

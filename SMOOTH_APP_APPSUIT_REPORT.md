@@ -63,14 +63,14 @@ This implementation uses an **archive reuse workflow** where the Xcode archive i
 
 ### 1.3 Test Environment
 
-| Component            | Details         |
-| -------------------- | --------------- |
-| **macOS Version**    | 15.2 (24C101)   |
-| **Xcode Version**    | 16.2 (16C5032a) |
-| **Flutter Version**  | 3.38.5          |
-| **Device(s) Tested** | TBD             |
-| **iOS Version**      | TBD             |
-| **Build Server**     | cloud.appsu.it  |
+| Component            | Details               |
+| -------------------- | --------------------- |
+| **macOS Version**    | 15.2 (24C101)         |
+| **Xcode Version**    | 16.2 (16C5032a)       |
+| **Flutter Version**  | 3.38.5                |
+| **Device(s) Tested** | iPhone 8 (Jailbroken) |
+| **iOS Version**      | iOS 16.7.5            |
+| **Build Server**     | cloud.appsu.it        |
 
 ---
 
@@ -1490,7 +1490,7 @@ Dynamic API Hiding must be enabled in the AppSuit build options. If not enabled,
 
 **Screenshots:**
 
-![Frida Installation](screenshots/test11-01-frida-install.png)
+<img src="screenshots/test11-01-frida-install.png" alt="Frida Installation" style="zoom:50%;" />
 *Figure 11.1: Installing Frida on jailbroken device via Sileo*
 
 ![Frida Hooking Attempt](screenshots/test11-02-frida-command.png)
@@ -1656,10 +1656,10 @@ Dynamic API Hiding must be enabled in the AppSuit build options. If not enabled,
 
 **Screenshots:**
 
-![lldb Installation](screenshots/test13-01-lldb-install.png)
+<img src="screenshots/test13-01-lldb-install.png" alt="lldb Installation" style="zoom:50%;" />
 *Figure 13.1: Installing lldb-10 on jailbroken device via Sileo*
 
-![SSH Connection](screenshots/test13-02-ssh-connection.png)
+<img src="screenshots/test13-02-ssh-connection.png" alt="SSH Connection" style="zoom:50%;" />
 *Figure 13.2: SSH connection to jailbroken device*
 
 ![lldb Attach Blocked](screenshots/test13-03-lldb-blocked.png)

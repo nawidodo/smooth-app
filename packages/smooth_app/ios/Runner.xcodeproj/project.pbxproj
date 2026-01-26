@@ -18,6 +18,8 @@
 		9DBAD1F37D5B55CEC37E1867 /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F5584182701C81F69481DA49 /* Pods_Runner.framework */; };
 		BA79461A2F276A55005F6662 /* libstscore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = BA7946152F276A55005F6662 /* libstscore.a */; };
 		BA79461C2F276A55005F6662 /* stscore.m in Sources */ = {isa = PBXBuildFile; fileRef = BA7946182F276A55005F6662 /* stscore.m */; };
+		BA79461F2F278D77005F6662 /* STAntiCapture.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = BA79461D2F278D6C005F6662 /* STAntiCapture.xcframework */; };
+		BA7946202F278D77005F6662 /* STAntiCapture.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = BA79461D2F278D6C005F6662 /* STAntiCapture.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -27,6 +29,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
+				BA7946202F278D77005F6662 /* STAntiCapture.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -175,6 +178,7 @@
 		BA7946152F276A55005F6662 /* libstscore.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libstscore.a; sourceTree = "<group>"; };
 		BA7946172F276A55005F6662 /* stscore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = stscore.h; sourceTree = "<group>"; };
 		BA7946182F276A55005F6662 /* stscore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = stscore.m; sourceTree = "<group>"; };
+		BA79461D2F278D6C005F6662 /* STAntiCapture.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = STAntiCapture.xcframework; sourceTree = "<group>"; };
 		CC79CA01C3C8FAAB4B96C4AD /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
 		CCDE754AC625BB5AD9FC50B1 /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
 		F5584182701C81F69481DA49 /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -188,6 +192,7 @@
 			files = (
 				BA79461A2F276A55005F6662 /* libstscore.a in Frameworks */,
 				9DBAD1F37D5B55CEC37E1867 /* Pods_Runner.framework in Frameworks */,
+				BA79461F2F278D77005F6662 /* STAntiCapture.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +261,7 @@
 		BA7946192F276A55005F6662 /* AppSuit */ = {
 			isa = PBXGroup;
 			children = (
+				BA79461D2F278D6C005F6662 /* STAntiCapture.xcframework */,
 				BA7946152F276A55005F6662 /* libstscore.a */,
 				BA7946172F276A55005F6662 /* stscore.h */,
 				BA7946182F276A55005F6662 /* stscore.m */,
